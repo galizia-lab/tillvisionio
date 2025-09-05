@@ -7,15 +7,13 @@ def VWS_read_test():
     """
     Testing the initialization of a tillvisionio.vws.VWSDataManager with a vws.log file
     """
-    test_file = "tests/testFiles/HS_bee_OXON_PELM_180718.vws.log"
-    expected_xl = "tests/testFiles/HS_bee_OXON_PELM_180718.vws.xls"
+    test_file = pl.Path(__file__).parent / "testFiles" / "HS_bee_PELM_180424b.vws.log"
+    expected_xl = pl.Path(__file__).parent / "testFiles" / "HS_bee_PELM_180424b.csv"
     vws_data = VWSDataManager(test_file)
-    expected_df = pd.read_excel(expected_xl, index_col=0)
+    expected_df = pd.read_csv(expected_xl, index_col=0)
     read_df = vws_data.get_all_metadata()
 
-    temp1 = read_df.applymap(lambda x: pd.to_numeric(x, errors="ignore", downcast="float"))
-    temp2 = expected_df.applymap(lambda x: pd.to_numeric(x, errors="ignore", downcast="float"))
-    assert temp1.equals(temp2)
+    assert read_df.to_string() == expected_df.to_string()
 
 
 # def vws_segregation_test():
@@ -51,9 +49,9 @@ def load_image_data_test():
     Testing the function get_image_data of tillvisionio.vws.VWSDataManager
     """
 
-    test_file = "tests/testFiles/HS_bee_OXON_PELM_180718.vws.log"
+    test_file = pl.Path(__file__).parent / "testFiles" / "HS_bee_PELM_180424b.vws.log"
 
-    labels = ["syringe00_NONL", "00_MOL", "01_LINT-4"]
+    labels = ["00_MOL", "01_LINT-4"]
 
     vws = VWSDataManager(test_file)
 
