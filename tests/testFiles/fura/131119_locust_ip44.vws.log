@@ -1,0 +1,125 @@
+Objects of 131119_locust_ip44.vws (E:\locust\131119_locust_ip44.vws)
+===================================
+Images
+=======
+[Fluo340nm_beam]
+Size:  160x 120 1 band(s)  1 slice(s)  80 frame(s)
+Datatype: 4,Image
+Location: E:\locust\131119_locust_ip44.pst\dbb2BB.pst
+UTC time: 1570398296
+timing [ms]: 50480 50680 50880 51080 51280 51480 51680 51880 52080 52280 52480 52680 52880 53080 53280 53480 53680 53880 54080 54280 54480 54680 54880 55080 55280 55480 55680 55880 56080 56280 56480 56680 56880 57080 57280 57480 57680 57880 58080 58280 58480 58680 58880 59080 59280 59480 59680 59880 60080 60280 60480 60680 60880 61080 61280 61480 61680 61880 62080 62280 62480 62680 62880 63080 63280 63480 63680 63880 64080 64280 64480 64680 64880 65080 65280 65480 65680 65880 66080 66280
+<start of info>
+Date : 10/06/19
+Start time of experiment : 11:44:56 PM
+Exposure time [ms]: 18
+Monochromator wavelength [nm]: 340
+Monochromator wavelength increment[nm]: 0
+Image type : Fluorescence
+Horizontal binning factor: 4
+Vertical binning factor: 4
+Chip window x-position: 0
+Chip window y-position: 0
+Chip window width: 160
+Chip window height: 120
+;To access complete timecode information use:
+;View/Configure.../Timecode Overlay...
+;OR: File/Save as.../Time Code Information (*.tci)
+0 50480
+79 66280
+
+<end of info>
+
+[Fluo380nm_beam]
+Size:  160x 120 1 band(s)  1 slice(s)  80 frame(s)
+Datatype: 4,Image
+Location: E:\locust\131119_locust_ip44.pst\dbb2BC.pst
+UTC time: 1570398296
+timing [ms]: 50506 50706 50906 51106 51306 51506 51706 51906 52106 52306 52506 52706 52906 53106 53306 53506 53706 53906 54106 54306 54506 54706 54906 55106 55306 55506 55706 55906 56106 56306 56506 56706 56906 57106 57306 57506 57706 57906 58106 58306 58506 58706 58906 59106 59306 59506 59706 59906 60106 60306 60506 60706 60906 61106 61306 61506 61706 61906 62106 62306 62506 62706 62906 63106 63306 63506 63706 63906 64106 64306 64506 64706 64906 65106 65306 65506 65706 65906 66106 66306
+<start of info>
+Date : 10/06/19
+Start time of experiment : 11:44:56 PM
+Exposure time [ms]: 8
+Monochromator wavelength [nm]: 380
+Monochromator wavelength increment[nm]: 0
+Image type : Fluorescence
+Horizontal binning factor: 4
+Vertical binning factor: 4
+Chip window x-position: 0
+Chip window y-position: 0
+Chip window width: 160
+Chip window height: 120
+;To access complete timecode information use:
+;View/Configure.../Timecode Overlay...
+;OR: File/Save as.../Time Code Information (*.tci)
+0 50506
+79 66306
+
+<end of info>
+
+[Fluo340nm_00]
+Size:  160x 120 1 band(s)  1 slice(s)  80 frame(s)
+Datatype: 4,Image
+Location: E:\Inga_locust\131119_locust_ip44.pst\dbb2BD.pst
+UTC time: 1570399246
+timing [ms]: 51290 51490 51690 51890 52090 52290 52490 52690 52890 53090 53290 53490 53690 53890 54090 54290 54490 54690 54890 55090 55290 55490 55690 55890 56090 56290 56490 56690 56890 57090 57290 57490 57690 57890 58090 58290 58490 58690 58890 59090 59290 59490 59690 59890 60090 60290 60490 60690 60890 61090 61290 61490 61690 61890 62090 62290 62490 62690 62890 63090 63290 63490 63690 63890 64090 64290 64490 64690 64890 65090 65290 65490 65690 65890 66090 66290 66490 66690 66890 67090
+<start of info>
+Date : 10/07/19
+Start time of experiment : 12:00:46 AM
+Exposure time [ms]: 18
+Monochromator wavelength [nm]: 340
+Monochromator wavelength increment[nm]: 0
+Image type : Fluorescence
+Horizontal binning factor: 4
+Vertical binning factor: 4
+Chip window x-position: 0
+Chip window y-position: 0
+Chip window width: 160
+Chip window height: 120
+;To access complete timecode information use:
+;View/Configure.../Timecode Overlay...
+;OR: File/Save as.../Time Code Information (*.tci)
+0 51290
+79 67090
+
+<end of info>
+
+[Fluo380nm_00]
+Size:  160x 120 1 band(s)  1 slice(s)  80 frame(s)
+Datatype: 4,Image
+Location: E:\Inga_locust\131119_locust_ip44.pst\dbb2BE.pst
+UTC time: 1570399246
+timing [ms]: 51316 51516 51716 51916 52116 52316 52516 52716 52916 53116 53316 53516 53716 53916 54116 54316 54516 54716 54916 55116 55316 55516 55716 55916 56116 56316 56516 56716 56916 57116 57316 57516 57716 57916 58116 58316 58516 58716 58916 59116 59316 59516 59716 59916 60116 60316 60516 60716 60916 61116 61316 61516 61716 61916 62116 62316 62516 62716 62916 63116 63316 63516 63716 63916 64116 64316 64516 64716 64916 65116 65316 65516 65716 65916 66116 66316 66516 66716 66916 67116
+<start of info>
+Date : 10/07/19
+Start time of experiment : 12:00:46 AM
+Exposure time [ms]: 8
+Monochromator wavelength [nm]: 380
+Monochromator wavelength increment[nm]: 0
+Image type : Fluorescence
+Horizontal binning factor: 4
+Vertical binning factor: 4
+Chip window x-position: 0
+Chip window y-position: 0
+Chip window width: 160
+Chip window height: 120
+;To access complete timecode information use:
+;View/Configure.../Timecode Overlay...
+;OR: File/Save as.../Time Code Information (*.tci)
+0 51316
+79 67116
+
+<end of info>
+
+
+Drivers
+=======
+IMPULS Big Image driver (Device)
+TILL IMAGO (Device)
+TILL Ratio Imaging driver (Device)
+
+XObjects
+=======
+fura2_nowait_short (TILL Protocol)
+lowres_fura (TILL Protocol)
+green (TILL Protocol)
+

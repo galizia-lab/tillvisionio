@@ -76,12 +76,19 @@ class VWSDataManager(object):
         with open(self.vws_log_file) as vws_fle:
             vws_log_text = vws_fle.read()
 
+        def to_numeric_with_catch(x):
+
+            try:
+                return pd.to_numeric(x)
+            except Exception:
+                return x
+
         with open(get_vws_log_template_filename()) as template_fle:
             textfsm_template = textfsm.TextFSM(template_fle)
             data = textfsm_template.ParseText(vws_log_text)
             self.data_df = pd.DataFrame(columns=textfsm_template.header, data=data)
-            self.data_df.replace("", np.NaN, inplace=True)
-            self.data_df = self.data_df.applymap(lambda x: pd.to_numeric(x, errors='ignore'))
+            self.data_df.replace("", pd.NA, inplace=True)
+            self.data_df = self.data_df.map(to_numeric_with_catch)
             self.data_df.reset_index(drop=False, inplace=True)
 
     def get_earliest_utc(self):
@@ -200,15 +207,18 @@ class VWSDataManager(object):
         wl2_last_inds = get_pairs_closer_than(wavelength1_last_timestamps, wavelength2_last_timestamps,
                                               min_dists)
 
-        wl1_result_df = pd.DataFrame()
-        wl2_result_df = pd.DataFrame()
+        wl1_result_rows = []
+        wl2_result_rows = []
 
         for ind, (wl2_first_ind, wl2_last_ind) in enumerate(zip(wl2_first_inds, wl2_last_inds)):
 
             if (wl2_first_ind >= 0) and (wl2_last_ind >= 0) and (wl2_first_ind == wl2_last_ind):
 
-                wl1_result_df = wl1_result_df.append(wavelength1_df.iloc[ind, :], ignore_index=True)
-                wl2_result_df = wl2_result_df.append(wavelength2_df.iloc[wl2_last_ind, :], ignore_index=True)
+                wl1_result_rows.append(wavelength1_df.iloc[ind, :])
+                wl2_result_rows.append(wavelength2_df.iloc[wl2_last_ind, :])
+
+        wl1_result_df = pd.DataFrame(wl1_result_rows).reset_index()
+        wl2_result_df = pd.DataFrame(wl2_result_rows).reset_index()
 
         return wl1_result_df, wl2_result_df
 
