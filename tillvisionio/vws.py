@@ -1,14 +1,17 @@
 import textfsm
-import pkg_resources
+import importlib
 import pandas as pd
 import numpy as np
 import pathlib as pl
 from scipy.spatial import cKDTree
+from tillvisionio import textfsm_templates
 
 
 def get_vws_log_template_filename():
-    return pkg_resources.resource_filename('tillvisionio',
-                                           "textfsm_templates/VWS_LOG_FSM_TEMPLATE.txt")
+    with importlib.resources.path(
+            textfsm_templates, "VWS_LOG_FSM_TEMPLATE.txt"
+    ) as template_filename:
+        return template_filename
 
 
 def load_pst(filename):
